@@ -16,4 +16,3 @@
 
 ### DevOps
 ![My Skills](https://skillicons.dev/icons?i=nginx,docker,ubuntu&theme=light)
-
